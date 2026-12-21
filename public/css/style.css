@@ -211,3 +211,7 @@ img{filter:none!important}
 @media(max-width:600px){.topbar span{display:none}.v2-hero{min-height:0}.v2-hero-inner{padding:56px 20px}.v2-hero h1{font-size:26px}.v2-hero-lead{font-size:14px}.v2-btn{width:100%}.v2-stats{grid-template-columns:1fr}.v2-stats>div{border-right:0;border-bottom:1px solid var(--line);padding:18px 20px}.v2-stats strong{font-size:32px}.v2-greet img{width:160px}.v2-work{padding:16px}.contact-band{padding:48px 20px}.contact-band .button.red,.contact-band .contact-phone{width:100%;text-align:center}.site-footer .footer-nav{grid-template-columns:repeat(2,auto)!important}}
 .site-footer .footer-nav a,.site-footer .footer-bottom a,.site-footer .footer-bottom span,.site-footer .brand-sub-ja{color:#c9d8e6!important}
 .site-footer .footer-nav a[aria-current=page]{color:#fff!important}
+.v2-split-text>div{flex:1 1 100%}
+.v2-split-text .v2-reasons{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.v2-work-empty{border:1px dashed #c9d3de;background:var(--soft);padding:40px 24px;text-align:center}
+.v2-work-empty p{margin:0;font-size:15px;line-height:2;color:var(--muted)}
