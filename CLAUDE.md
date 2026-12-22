@@ -12,7 +12,7 @@
 - ヘッダー・フッター・お問い合わせ帯は全6ページに同じものが入っている。変更時は全ページを揃える
 - 採用ページ（recruit.html）は現在「準備中」表示。募集要項・応募フォームは初版のコミット履歴に残っているので、再開時はそこから戻す
 - 施工実績のデータ：`public/js/works-data.js`、写真：`public/assets/img/works/`
-- フォーム送信設定：`public/js/form-config.js`（Web3Forms の accessKey）
+- フォーム送信：`src/worker.js` の /api/contact が Cloudflare のメール送信（send_email）で daishinkogyo.warabi@gmail.com に届ける（外部サービスは使わない方針）。宛先は Cloudflare の Email Routing で確認済みのアドレスのみ
 - 電話番号は表示用 `048-431-2045` と リンク用 `tel:0484312045` の2形式で全ページにある
 
 ## 作業の流れ（必ず守る）
