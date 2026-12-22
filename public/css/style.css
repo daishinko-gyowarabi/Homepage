@@ -227,3 +227,11 @@ img{filter:none!important}
 @media(max-width:600px){.v2-movie-frame{flex-basis:100%;max-width:300px}}
 .v2-free{display:inline-block;margin-left:.4em;color:#fff;border-bottom:2px solid #9fd0f0}
 .v2-photo-note{position:absolute;right:16px;bottom:12px;z-index:2;margin:0;font-size:11px;color:#ffffffcc;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+/* トップの写真：左に文章・右に写真の2列 */
+.v2-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);min-height:620px;align-items:stretch}
+.v2-hero:after{display:none}
+.v2-hero-inner{grid-column:1;grid-row:1;align-self:center;max-width:none;padding:72px clamp(24px,4vw,64px) 72px max(var(--pad),calc((100vw - 1208px)/2))}
+.v2-hero-media{grid-column:2;grid-row:1;position:relative;min-height:100%}
+.v2-hero-media .v2-hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.v2-hero-media .v2-photo-note{right:12px;bottom:10px}
+@media(max-width:880px){.v2-hero{grid-template-columns:1fr;min-height:0}.v2-hero-media{grid-column:1;grid-row:1;height:340px;min-height:0}.v2-hero-inner{grid-row:2;padding:40px 20px 48px}}
