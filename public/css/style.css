@@ -281,3 +281,4 @@ img{filter:none!important}
 .price-faq details{border-bottom:1px solid var(--line);padding:16px 4px}
 .price-faq summary{cursor:pointer;font-weight:700;font-size:16px;line-height:1.7}
 .price-faq details p{margin:10px 0 0;font-size:15px;line-height:1.95}
+#services .v2-services{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
