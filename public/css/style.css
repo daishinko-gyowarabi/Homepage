@@ -258,3 +258,4 @@ img{filter:none!important}
 .blog-card-meta{font-size:12px!important;margin:0!important}
 .blog-empty{padding:24px;border:1px dashed var(--line);text-align:center;color:var(--muted)}
 .submain.blog-page>section.blog-head{padding-left:max(20px,calc((100% - 840px)/2))!important;padding-right:max(20px,calc((100% - 840px)/2))!important}.submain.blog-page>.breadcrumb{max-width:none;padding-left:max(20px,calc((100% - 840px)/2));padding-right:max(20px,calc((100% - 840px)/2))}
+.v2-photo-note{background:rgba(0,0,0,.5);color:#fff!important;padding:3px 8px;border-radius:2px;text-shadow:none!important;line-height:1.4}
