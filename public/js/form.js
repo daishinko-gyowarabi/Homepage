@@ -86,17 +86,14 @@
 
     async function send(btn, status) {
       status.textContent = '';
-      if (!cfg.accessKey) {
+      if (!cfg.endpoint) {
         status.textContent = '現在、フォームからの送信を準備中です。お手数ですが、お電話でお問い合わせください。';
         return;
       }
       btn.disabled = true;
       btn.firstChild.textContent = '送信中…';
-      const data = { access_key: cfg.accessKey, subject: (cfg.subjects || {})[kind] || 'ホームページからの送信', from_name: '大伸工業 ホームページ' };
-      fields.forEach(el => { data[el.name] = el.value.trim(); });
-      const nameEl = form.querySelector('[name="お名前"]');
-      if (nameEl) data.name = nameEl.value.trim();
-      data.botcheck = form.querySelector('[name=botcheck]').checked;
+      const bot = form.querySelector('[name=botcheck]');
+      const data = { kind: kind, fields: fields.map(el => [labelOf(el), el.value.trim()]), botcheck: bot ? bot.checked : false };
       try {
         const res = await fetch(cfg.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
         const json = await res.json().catch(() => ({}));
