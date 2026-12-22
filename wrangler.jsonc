@@ -5,7 +5,11 @@
   "compatibility_date": "2026-09-01",
   "workers_dev": true,
   "preview_urls": true,
-  "previews": {},
+  "previews": {
+    "send_email": [
+      { "name": "MAIL", "destination_address": "daishinkogyo.warabi@gmail.com" }
+    ]
+  },
   "routes": [
     { "pattern": "daishinkogyo-warabi.com", "custom_domain": true },
     { "pattern": "www.daishinkogyo-warabi.com", "custom_domain": true }
