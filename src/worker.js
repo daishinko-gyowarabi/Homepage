@@ -55,7 +55,7 @@ async function handleContact(request, env) {
     await env.MAIL.send(new EmailMessage(FROM, TO, raw));
   } catch (e) {
     console.error('send failed', e && e.message);
-    return json({ success: false, message: 'send failed' }, 502);
+    return json({ success: false, message: 'send failed', detail: String(e && e.message).slice(0, 200) }, 502);
   }
   return json({ success: true });
 }
