@@ -236,4 +236,3 @@ img{filter:none!important}
 .v2-hero-media .v2-photo-note{right:12px;bottom:10px}
 @media(max-width:880px){.v2-hero{grid-template-columns:1fr;min-height:0}.v2-hero-media{grid-column:1;grid-row:1;height:340px;min-height:0}.v2-hero-inner{grid-row:2;padding:40px 20px 48px}}
 @media(min-width:881px){.v2-hero h1{font-size:clamp(28px,3vw,44px)}.v2-hero h1 span{white-space:nowrap}}
-.v2-hero-media .v2-photo-note{right:24px}
