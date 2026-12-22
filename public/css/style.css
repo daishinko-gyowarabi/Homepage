@@ -225,3 +225,4 @@ img{filter:none!important}
 .v2-movie-points li:before{content:'';position:absolute;left:16px;top:50%;width:10px;height:10px;margin-top:-5px;background:var(--red);border-radius:50%}
 .v2-movie-note{margin:0 0 14px;font-size:13px;color:var(--muted)}
 @media(max-width:600px){.v2-movie-frame{flex-basis:100%;max-width:300px}}
+.v2-free{display:inline-block;margin-left:.4em;color:#fff;border-bottom:2px solid #9fd0f0}
