@@ -294,3 +294,27 @@ img{filter:none!important}
 .v2-campaign-btn{display:inline-block;background:var(--red);color:#fff!important;text-decoration:none;font-weight:700;padding:16px 22px;white-space:nowrap}
 .v2-campaign-btn:hover{background:var(--navy)}
 @media (max-width:880px){.v2-campaign{grid-template-columns:1fr;padding:22px 20px}.v2-campaign-label{justify-self:start}.v2-campaign-btn{text-align:center}}
+/* お知らせ */
+.v2-news{max-width:1208px;margin:40px auto 0;padding:0 20px;box-sizing:content-box}
+.v2-news-head{display:flex;align-items:baseline;gap:16px;margin-bottom:8px}
+.v2-news-head .v2-kicker{margin:0}
+.v2-news-head h2{margin:0;font-family:var(--mincho)!important;font-size:22px}
+.v2-news-head a{margin-left:auto;font-size:14px;font-weight:700;color:var(--red)!important;text-decoration:none}
+.news-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.news-list a{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;padding:16px 4px;border-bottom:1px solid var(--line);color:var(--ink)!important;text-decoration:none;font-weight:700;font-size:15px}
+.news-list a:hover{background:var(--soft)}
+.news-list time{font-family:'Archivo',sans-serif;font-weight:600;font-size:13px;color:var(--muted);min-width:7.5em}
+.news-cat{display:inline-block;font-size:11.5px;font-weight:700;color:#fff;background:var(--navy);padding:3px 10px;line-height:1.5}
+.news-wrap{max-width:880px;margin:0 auto;padding:40px 20px 72px}
+.news-item{margin-top:56px;scroll-margin-top:110px}
+.news-meta{display:flex;align-items:center;gap:12px;margin:0 0 8px;font-size:13px;color:var(--muted)}
+.news-item h2{margin:0 0 18px;padding-bottom:10px;border-bottom:2px solid var(--navy);font-family:var(--mincho)!important;font-size:clamp(21px,2.4vw,26px);line-height:1.5}
+.news-item p{font-size:15.5px;line-height:2;margin:0 0 1em}
+.news-item p a:not(.v2-campaign-btn){color:var(--red);font-weight:700}
+.news-item strong{color:var(--red);font-size:1.15em}
+.news-table{width:100%;border-collapse:collapse;margin:0 0 1.2em;font-size:15px}
+.news-table th,.news-table td{border:1px solid var(--line);padding:12px 14px;text-align:left;line-height:1.7}
+.news-table th{background:var(--soft);width:8em;white-space:nowrap}
+.price-campaign{margin:0 0 28px;padding:14px 18px;border:2px solid var(--red);font-size:15px;font-weight:700;line-height:1.8;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.price-campaign .news-cat{background:var(--red)}
+.price-campaign a{color:var(--red);margin-left:auto}

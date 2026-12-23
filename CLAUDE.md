@@ -13,6 +13,7 @@
 - 採用ページ（recruit.html）は現在「準備中」表示。募集要項・応募フォームは初版のコミット履歴に残っているので、再開時はそこから戻す
 - 施工実績のデータ：`public/js/works-data.js`、写真：`public/assets/img/works/`
 - フォーム送信：`src/worker.js` の /api/contact が Cloudflare のメール送信（send_email）で daishinkogyo.warabi@gmail.com に届ける（外部サービスは使わない方針）。宛先は Cloudflare の Email Routing で確認済みのアドレスのみ
+- お知らせ：`public/news.html`（新しいものを上に追加）。トップページの「お知らせ」欄（index.html の .v2-news）にも最新3件を手で反映する
 - 電話番号は表示用 `048-431-2045` と リンク用 `tel:0484312045` の2形式で全ページにある
 
 ## 作業の流れ（必ず守る）
