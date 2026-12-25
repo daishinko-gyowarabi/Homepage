@@ -63,6 +63,12 @@ async function handleContact(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // www 付きで来たら、www なしのアドレスへ自動で案内する（Googleが同じページを2つと数えないように）
+    if (url.hostname === 'www.daishinkogyo-warabi.com') {
+      url.hostname = 'daishinkogyo-warabi.com';
+      url.protocol = 'https:';
+      return Response.redirect(url.toString(), 301);
+    }
     if (url.pathname === '/api/contact') return handleContact(request, env);
     return env.ASSETS.fetch(request);
   },
