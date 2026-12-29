@@ -7,9 +7,10 @@
 ## 構成
 - サイト本体は `public/`（HTML/CSS/JS のみ。ビルド工程なし）
 - `main` に push すると Cloudflare Workers（プロジェクト名 `homepage`）が自動で本番公開（1〜2分）
-- 共通デザイン：`public/css/style.css`（色は `:root` の変数。`--red` が実際はブランドの青 #1a9bd7、`--paper` が背景色）
+- 共通デザイン：`public/css/style.css` の上に `public/css/v3.css`（2026/12/29〜の明るいデザイン。色は --v3-blue #1a7fc0・--v3-yellow #f6ab00、文字は見出し＝Shippori Mincho B1／本文＝Noto Sans JP／英字・数字＝Lato）を重ねている。CSSを変えたら全HTMLの `?v=` を更新
+- ヘッダー（.v3-hd）・お問い合わせ帯（.v3-ct）・フッター（.v3-ft）は全ページ共通。コラムのページは company.html を元に tools/blog/build.py で作るので、共通部分を変えたら build.py も実行
 - 各ページの多くの見た目はHTMLのインラインstyleに直接書かれている。色などを変えるときは CSS 変数だけでなく、全HTMLのインラインstyleも検索して揃えること
-- ヘッダー・フッター・お問い合わせ帯は全6ページに同じものが入っている。変更時は全ページを揃える
+- ヘッダー・フッター・お問い合わせ帯は全ページに同じものが入っている。変更時は全ページを揃える
 - 採用ページ（recruit.html）は現在「準備中」表示。募集要項・応募フォームは初版のコミット履歴に残っているので、再開時はそこから戻す
 - 施工実績のデータ：`public/js/works-data.js`、写真：`public/assets/img/works/`
 - フォーム送信：`src/worker.js` の /api/contact が Cloudflare のメール送信（send_email）で daishinkogyo.warabi@gmail.com に届ける（外部サービスは使わない方針）。宛先は Cloudflare の Email Routing で確認済みのアドレスのみ
